@@ -3,31 +3,186 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Calendar</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
     <link rel="stylesheet" href ="./css/style.css">
 </head>
 <body>
+    <div class="container mt-4">
     <header>
         <nav class="navbar navbar-expand-lg bg-light">
             <div class="container-fluid">
                 <ul class="navbar-nav mx-auto">
                     <li class="nav-item">
-                        <a class="nav-link" href="home.html">Home</a>
+                        <a class="nav-link btn btn-primary" href="home.html">Home</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="calendar.html">Calendar</a>
+                        <a class="nav-link btn btn-primary" href="calendar.html">Calendar</a>
                     </li>
                     <li>
-                        <a class="nav-link" href="dining.html">Dining</a>
+                        <a class="nav-link btn btn-primary" href="dining.html">Dining</a>
                     </li>
                     <li>
-                        <a class="nav-link" href="resources.html">Resources</a>
+                        <a class="nav-link btn btn-primary" href="resources.html">Resources</a>
                     </li>
                 </ul>
             </div>
         </nav>
     </header>
+
+    <!--Main Content-->
+    <!--Events Section-->
+    <main>
+        <!--Events section-->
+        <h2 class="ms-3">Upcoming Events</h2>
+        <div class="row">
+            <section class="col-md-7 mb-4 mx-auto">
+        <div class="container d-flex justify-content-center">
+            <div class="d-flex justify-content-between align-items-center w-100">
+                <div>
+                <h3 id="event-text">Event</h3>
+                </div>
+                <div class="text-end">
+                <p id="time-text">Date and time</p>
+            </div>
+            </div>
+            </div>
+            </section>
+
+             <section class="col-md-7 mb-4 mx-auto">
+        <div class="container d-flex justify-content-center">
+            <div class="d-flex justify-content-between align-items-center w-100">
+                <div>
+                <h3 id="event-text">Event</h3>
+                </div>
+                <div class="text-end">
+                <p id="time-text">Date and time</p>
+            </div>
+            </div>
+            </div>
+            </section>
+
+             <section class="col-md-7 mb-4 mx-auto">
+        <div class="container d-flex justify-content-center">
+            <div class="d-flex justify-content-between align-items-center w-100">
+                <div>
+                <h3 id="event-text">Event</h3>
+                </div>
+                <div class="text-end">
+                <p id="time-text">Date and time</p>
+            </div>
+            </div>
+            </div>
+            </section>
+        </div>
+
+        <h2 class="ms-3">Calendar</h2>
+        <div class="month">
+            <div class="month">
+  <ul>
+    <li class="prev">&#10094;</li>
+    <li class="next">&#10095;</li>
+    <li>November<br><span style="font-size:18px">2026</span></li>
+  </ul>
+</div>
+
+<ul class="weekdays">
+  <li>Mo</li>
+  <li>Tu</li>
+  <li>We</li>
+  <li>Th</li>
+  <li>Fr</li>
+  <li>Sa</li>
+  <li>Su</li>
+</ul>
+
+<ul class="days">
+  <li id="slot-1">1</li>
+  <li id="slot-2">2</li/>
+  <li id="slot-3">3</li>
+  <li id="slot-4">4</li>
+  <li id="slot-5">5</li>
+  <li id="slot-6">6</li>
+  <li id="slot-7">7</li>
+  <li id="slot-8">8</li>
+  <li id="slot-9">9</li>
+  <li id="slot-10">10</li>
+  <li id="slot-11">11</li>
+  <li id="slot-12">12</li>
+  <li id="slot-13">13</li>
+  <li id="slot-14">14</li>
+  <li id="slot-15">15</li>
+  <li id="slot-16">16</li>
+  <li id="slot-17">17</li>
+  <li id="slot-18">18</li>
+  <li id="slot-19">19</li>
+  <li id="slot-20">20</li>
+  <li id="slot-21">21</li>
+  <li id="slot-22">22</li>
+  <li id="slot-23">23</li>
+  <li id="slot-24">24</li>
+  <li id="slot-25">25</li>
+  <li id="slot-26">26</li>
+  <li id="slot-27">27</li>
+  <li id="slot-28">28</li>
+  <li id="slot-29">29</li>
+  <li id="slot-30">30</li>
+  <li id="slot-31">31</li>
+  <li id="slot-32"></li>
+  <li id="slot-33"></li>
+  <li id="slot-34"></li>
+  <li id="slot-35"></li>
+  </ul>
+        </div>
+
+        </main>
+        <footer>
+        <!--About Section-->
+        <div class="container d-flex justify-content-center">
+            <div class="d-flex justify-content-between align-items-center w-100 gap-5">
+        <div>
+        <h3>About</h3>
+        </div>
+
+        <div>
+        <p>The Campus Life Suepr App is a website made to make college easier for students with showing upcoming events, dining info, tutoring resources, and a campus map.</p>
+        </div>
+        </div>
+        </div>
+
+        <!--College Website Section-->
+
+        <div class="container d-flex justify-content-center">
+            <div class="d-flex justify-content-between align-items-center w-50">
+        <div>
+        <h3>College Website</h3>
+        </div>
+
+        <div>
+            <a href="https://www.monmouthcollege.edu/">Visit monmouthcollege.edu</a>
+        </div>
+        </div>
+        </div>
+
+        <!--Contact Section-->
+
+        <div class="container d-flex justify-content-center">
+            <div class="d-flex justify-content-between align-items-center w-50">
+        <div>
+        <h3>Contact</h3>
+        </div>
+
+        <div>
+            <p>Email:
+            <a href="mailto:xstoub@mounmouthcollege.edu">xstoub@monmouthcollege.edu</a>
+            </p>
+        </div>
+        </div>
+    </footer>
+    
+    <script src = "./js/script.js"></script>
+    </div>
+
     
 </body>
 </html>
